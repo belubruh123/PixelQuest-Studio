@@ -1,0 +1,19 @@
+# Build results
+/target/
+/exports/
+/PixelQuest for Mac.zip
+__pycache__/
+*.bak
+
+# Private: the key that signs your Android apps. Never share it, and keep a copy.
+android-key.bin
+
+# Your own games and editor settings (the program makes these itself)
+/projects/
+pixelquest_prefs.json
+
+# Preview pictures of the art tools
+/tools/art/out/
+
+# The video trailer of the example game: not a part of the app
+/tools/trailer/

@@ -1,0 +1,31 @@
+# The player for websites and phones: the engine (../src) without the editor, for the browser.
+# Build it with web/build.ps1. The finished files are in assets/web, so nobody needs to build
+# this to export a game.
+[package]
+name = "pixelquest-web"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[lib]
+name = "pq_core"
+path = "../src/lib.rs"
+doc = false
+
+[[bin]]
+name = "player"
+path = "main.rs"
+
+[dependencies]
+mlua = { version = "0.10", features = ["lua54", "vendored"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.17"
+jpeg-decoder = { version = "0.3", default-features = false }
+symphonia = { version = "=0.5.4", default-features = false, features = ["mp3", "ogg", "vorbis", "wav", "pcm", "adpcm", "flac"] }
+
+[profile.release]
+debug = 0
+opt-level = 2
+codegen-units = 16

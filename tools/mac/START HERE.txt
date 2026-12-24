@@ -1,0 +1,48 @@
+PixelQuest Studio for Mac
+=========================
+
+SET UP (once, needs internet)
+
+1. Unzip this file. Move the PixelQuest folder to where you want to keep it,
+   for example your home folder.
+
+2. Open Terminal: press Cmd + Space, type  Terminal  and press Enter.
+
+3. Type  bash  and then one space. Don't press Enter yet.
+
+4. Drag the file "start-mac.command" from the PixelQuest folder into the
+   Terminal window. Now press Enter.
+
+5. If a window from Apple asks to install developer tools, click Install and
+   wait. The rest goes by itself. The first time takes a few minutes.
+
+PixelQuest opens when it is ready.
+
+(Use Terminal for this. If you double-click "start-mac.command", your Mac
+probably blocks it because it came from the internet.)
+
+
+EVERY DAY
+
+Double-click "PixelQuest Studio" in the PixelQuest folder.
+Keep it next to the "projects" folder: your games are saved there.
+If your Mac asks to let PixelQuest use files in this folder, click Allow.
+
+
+GOOD TO KNOW ON A MAC
+
+- Cmd works like Ctrl: Cmd+S saves, Cmd+Z undoes.
+- Cmd+R plays and stops your game (F5 works too).
+- Trackpad: two fingers move the map, a pinch zooms.
+- Build game makes a Mac app. To build a Windows .exe, copy your project file
+  (.rpgproj, in "projects") to your Windows PC and build it there.
+- If you send a built game to a friend with a Mac, their Mac warns that it
+  doesn't know who made it. They can allow it in
+  System Settings > Privacy & Security > Open Anyway.
+
+
+TO FREE SPACE OR REMOVE IT
+
+After the set up you can delete the folder "engine/target" and the hidden
+folder ".rust". To remove PixelQuest, delete the whole PixelQuest folder.
+Copy "projects" first if you want to keep your games.

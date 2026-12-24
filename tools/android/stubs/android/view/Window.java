@@ -1,0 +1,1 @@
+package android.view; public abstract class Window { public void addFlags(int f) {} public final WindowManager.LayoutParams getAttributes() { return null; } public void setAttributes(WindowManager.LayoutParams p) {} }

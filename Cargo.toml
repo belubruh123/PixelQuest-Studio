@@ -1,0 +1,46 @@
+[package]
+name = "pixelquest"
+version = "0.1.0"
+edition = "2021"
+description = "PixelQuest Studio - a simple pixel-art RPG maker"
+
+# The engine (src/lib.rs) and the program with the editor (src/main.rs).
+[lib]
+name = "pq_core"
+path = "src/lib.rs"
+doc = false
+
+[[bin]]
+name = "pixelquest"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "=0.29.1", default-features = false, features = ["default_fonts", "glow"] }
+egui = "=0.29.1"
+mlua = { version = "0.10", features = ["lua54", "vendored"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Gamepads: Xbox, PlayStation, Switch and most others.
+gilrs = "=0.11.1"
+# Packing the game into the website (both are used by the picture and window libraries anyway).
+flate2 = "1"
+getrandom = "0.2"
+png = "0.17"
+# Pictures: JPG decoding (pure Rust, no threads).
+jpeg-decoder = { version = "0.3", default-features = false }
+# Music import: MP3 / OGG / WAV / FLAC decoding (pure Rust).
+symphonia = { version = "=0.5.4", default-features = false, features = ["mp3", "ogg", "vorbis", "wav", "pcm", "adpcm", "flac"] }
+
+# Light build settings: no debug info keeps compile/link memory low.
+[profile.dev]
+debug = 0
+opt-level = 0
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 1
+
+[profile.release]
+debug = 0
+opt-level = 2
+codegen-units = 16

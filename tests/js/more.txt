@@ -1,0 +1,40 @@
+023
+02313 4
+0
+02313[h][é][y]
+02313[h][é][y]0002
+0,1,2
+7 8
+2
+4:3
+one ab ab def9 def99
+v 1
+v 3
+11 3 5 11
+120 3 3
+7
+6
+hoisted
+Tom1,Tom2 Tom!!
+fin
+fin
+fin
+fin
+fine caught bad ret caught text
+null read
+f2
+in
+Hello World| 2 a+b+c cba
+heLlo heLLo true true true 4
+bc ef bcd b c undefined ababab 007 7--|
+3.14 51 121 13 42 3.5 true true 1
+2 3 3 -2 3 1 4 -1 -2 5 -Infinity
+1 5 a	b\nAB it's line
+break
+1,2,3  1,2,3 1,2
+dangling else
+3 5
+true true true true
+1
+6
+end

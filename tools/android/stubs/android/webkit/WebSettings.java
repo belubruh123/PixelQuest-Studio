@@ -1,0 +1,1 @@
+package android.webkit; public abstract class WebSettings { public abstract void setJavaScriptEnabled(boolean b); public void setDomStorageEnabled(boolean b) {} public void setMediaPlaybackRequiresUserGesture(boolean b) {} }

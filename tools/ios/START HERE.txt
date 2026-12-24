@@ -1,0 +1,18 @@
+__TITLE__ for iPhone and iPad
+=============================
+
+Apple only lets a Mac make iPhone apps. On a Mac:
+
+1. Install Xcode from the App Store (free, but big).
+2. Double-click "__NAME__.xcodeproj".
+3. Click the blue "Game" on the left, then "Signing & Capabilities", and choose your
+   name under "Team" (a free Apple account is enough for your own iPhone).
+4. Connect your iPhone, choose it at the top of the window, and press the play button.
+   The first time, the iPhone asks you to turn on "Developer Mode" (Settings, Privacy &
+   Security) and to trust your account (Settings, General, VPN & Device Management).
+
+With a free account the app works for 7 days, then press play in Xcode again. For the App
+Store you need the paid Apple Developer Program.
+
+No Mac? Export the game as a website instead, open it on the iPhone in Safari, tap Share and
+then "Add to Home Screen". It gets its icon and opens in full screen like an app.

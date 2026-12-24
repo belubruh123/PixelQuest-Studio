@@ -1,0 +1,1 @@
+package android.view; public final class MotionEvent extends InputEvent { public final int getSource() { return 0; } public final int getAction() { return 0; } public final float getAxisValue(int a) { return 0; } }
